@@ -1,2 +1,3 @@
-<center><button class="button-save large"><a href="https://github.com/lockworld/DeleteTemporaryFiles/raw/master/DeleteTemporaryFiles.exe" target="_blank" class="btn btn-secondary">Download [DeleteTemporaryFiles.exe]</a></button></center><br/>
-<i><b>WARNING: Download this file at your own risk! Please see the warnings in the [ReadMe](https://github.com/lockworld/DeleteTemporaryFiles) file!</b></i>
+[Download](https://github.com/lockworld/DeleteTemporaryFiles/raw/master/DeleteTemporaryFiles.exe)
+
+_*WARNING: Download this file at your own risk! Please see the warnings in the [ReadMe](https://github.com/lockworld/DeleteTemporaryFiles) file!*_
