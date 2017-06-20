@@ -1,0 +1,1 @@
+<button onclick="window.open('https://github.com/lockworld/DeleteTemporaryFiles/raw/master/DeleteTemporaryFiles.exe','target=_blank');">Download</button>
