@@ -22,7 +22,7 @@ Although I am still actively developing this project to add improvements to the 
 # Instructions
 1. Download the executable file ([Available here](/lockworld/DeleteTemporaryFiles/blob/master/DeleteTemporaryFiles.exe?raw=true)) and save it somewhere you'll be able to access later on.
 
-2. Create a new scheduled task using the Windows Task Scheduler. In the "Program/Script" prompt, enter (or select) the path to the DeleteTemporaryFiles.exe file. In the "Add Arguments (optional)" field, enter the file path to the temporary folder you want to scan, surrounded by quotes, followed by a number indicating the number of days you want your temporary files to be available.
+2. Create a new scheduled task using the Windows Task Scheduler. In the "Program/Script" prompt, enter (or select) the path to the DeleteTemporaryFiles.exe file. In the "Add Arguments (optional)" field, enter the file path to the temporary folder you want to scan, surrounded by quotes, followed by a space and then a number indicating the number of days you want your temporary files to be available.
 
 ### Notes
 * If the folder specified in the command line arguments does not exist, the application will create it automatically
